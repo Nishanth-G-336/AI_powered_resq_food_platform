@@ -1,0 +1,48 @@
+# Environment variables and secrets
+.env
+backend/.env
+*.env
+!.env.example
+
+# Python bytecode, caches, and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ML Model checkpoints and weights (Large Binaries)
+*.keras
+*.h5
+*.tflite
+*.weights
+*.ckpt*
+backend/app/ai/models/*.keras
+backend/app/ai/models/*.h5
+
+# Node dependencies and build artifacts
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+.vite/
+
+# Runtime uploads and generated/temporary files
+backend/uploads/
+uploads/
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Local-only legacy/stale stubs in archive
+archive/legacy_*/
+archive/stale_ide_tab_stub/

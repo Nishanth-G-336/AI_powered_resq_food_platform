@@ -1,0 +1,29 @@
+{
+  "model_file": "best_food_model_18class.keras",
+  "class_names": [
+    "chole_bhature",
+    "dal_makhani",
+    "idli",
+    "chapati",
+    "samosa",
+    "masala_dosa",
+    "dhokla",
+    "pakode",
+    "kadai_paneer",
+    "fried_rice",
+    "pav_bhaji",
+    "butter_naan",
+    "momos",
+    "burger",
+    "kaathi_rolls",
+    "pizza",
+    "white_rice",
+    "biryani"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "color_mode": "RGB",
+  "preprocessing": "MobileNetV2 preprocess_input"
+}
